@@ -1,7 +1,55 @@
 {
-  "edition": "2026-11-23",
+  "edition": "2026-11-30",
   "mode": "automated",
   "articles": [
+    {
+      "id": "news-8afa70ab16c4710e",
+      "category": "regulatory",
+      "date": "2026-11-30",
+      "region": "United States (named in headline)",
+      "title": "FDA clears 1st Siemens Healthineers MRI system designed for interventional radiology",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/fda-clears-1st-siemens-healthineers-mri-system-designed-interventional-radiology",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Check the authorised indication, jurisdiction and compatibility with your clinical workflow before considering adoption. Ask for the decision record and local validation evidence.",
+      "watch": "Regulatory authorisation does not by itself demonstrate improved patient outcomes, reimbursement or suitability for every scanner.",
+      "method": "source-digest",
+      "checked": "2026-11-30",
+      "created": "2026-11-30"
+    },
+    {
+      "id": "news-1916092b07ae6b28",
+      "category": "ma",
+      "date": "2026-11-25",
+      "region": "Location not stated in headline",
+      "title": "New PET tracer ‘cocktail’ could help find root cause of hospital-acquired infections",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/new-pet-tracer-cocktail-could-help-find-root-cause-hospital-acquired-infections",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Review whether a proposed ownership change could affect service support, supplier choice or contract renewal. Ask the companies about product roadmaps and continuity arrangements.",
+      "watch": "Check whether this is an agreement, a proposal or a completed transaction. Do not assume that an announced deal has closed.",
+      "method": "source-digest",
+      "checked": "2026-11-30",
+      "created": "2026-11-30"
+    },
+    {
+      "id": "news-3d6df0660debe5e5",
+      "category": "partnerships",
+      "date": "2026-11-24",
+      "region": "Location not stated in headline",
+      "title": "Dakota Radiology opens expanded imaging center with hospital partner",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/dakota-radiology-opens-expanded-imaging-center-hospital-partner",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-11-30",
+      "created": "2026-11-30"
+    },
     {
       "id": "news-c09e4f3b0d96af7c",
       "category": "partnerships",
@@ -65,6 +113,22 @@
       "method": "source-digest",
       "checked": "2026-11-23",
       "created": "2026-11-23"
+    },
+    {
+      "id": "news-03eb428a8af27e51",
+      "category": "funding",
+      "date": "2026-11-19",
+      "region": "Location not stated in headline",
+      "title": "‘AI-enabled’ radiology practice raises $100M in growth capital",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/ai-enabled-radiology-practice-raises-100m-growth-capital",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "For commercial financing, ask how capital supports product delivery and long-term maintenance; for research grants or R&D spending, check study scope, timelines and clinical translation.",
+      "watch": "Announced funding, R&D investment or grant allocation does not by itself establish profitability, cash runway, completed research or routine clinical adoption. Check the disclosed terms before drawing conclusions.",
+      "method": "source-digest",
+      "checked": "2026-11-30",
+      "created": "2026-11-30"
     },
     {
       "id": "news-94def217875929fb",
@@ -568,7 +632,7 @@
     }
   ],
   "backend": {
-    "last_attempt": "2026-11-23",
+    "last_attempt": "2026-11-30",
     "sources": [
       {
         "name": "Radiology Business",
@@ -580,30 +644,35 @@
       },
       {
         "name": "FDA News",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       },
       {
         "name": "Google News · regulatory",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       },
       {
         "name": "Google News · ma",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       },
       {
         "name": "Google News · funding",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       },
       {
         "name": "Google News · partnerships",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       }
     ],
     "new_articles": 4,
     "ai_articles": 0,
     "ai_errors": 0,
     "ai_enabled": false,
-    "successful_sources": 7
+    "successful_sources": 2
   },
   "seen": [
     {
@@ -775,6 +844,26 @@
       "title": "Siemens Healthineers Secures FDA Clearance for Syngo.CT Coronary Cockpit Software",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWhKWXdKcDlaV0VvUFRTcmlJWTViVUJES3cxR0U2OFlzVl9Gb1o0eGVpdGptRm9UbWtneURNa0ZyQVVhSzk1RkpSSGNKM3MyazhxQzQ3ci04UFJCdG5fU3RFeE9Wd1o3M1A2SzJPTVVfbGJ0Nncta0tQTm5tdTBER0NjY1hJTXREVVN4QlplRC1pM2NldTdGWXF4QTNXLUlMdDZhOWlDR1NzVEZlUXF3MV9VNE9VS2VCVVFz?oc=5",
       "date": "2026-11-21"
+    },
+    {
+      "title": "FDA clears 1st Siemens Healthineers MRI system designed for interventional radiology",
+      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/fda-clears-1st-siemens-healthineers-mri-system-designed-interventional-radiology",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "New PET tracer ‘cocktail’ could help find root cause of hospital-acquired infections",
+      "url": "https://radiologybusiness.com/topics/medical-imaging/nuclear-medicine/pet-ct/new-pet-tracer-cocktail-could-help-find-root-cause-hospital-acquired-infections",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Dakota Radiology opens expanded imaging center with hospital partner",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/dakota-radiology-opens-expanded-imaging-center-hospital-partner",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "‘AI-enabled’ radiology practice raises $100M in growth capital",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/ai-enabled-radiology-practice-raises-100m-growth-capital",
+      "date": "2026-11-19"
     }
   ]
 }
