@@ -1,7 +1,71 @@
 {
-  "edition": "2026-11-30",
+  "edition": "2026-12-07",
   "mode": "automated",
   "articles": [
+    {
+      "id": "news-f01f91583a55ec52",
+      "category": "funding",
+      "date": "2026-12-07",
+      "region": "Location not stated in headline",
+      "title": "New Lantern raises $55M to expand AI-native radiology workflow platform",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/new-lantern-raises-55m-expand-ai-native-radiology-workflow-platform",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "For commercial financing, ask how capital supports product delivery and long-term maintenance; for research grants or R&D spending, check study scope, timelines and clinical translation.",
+      "watch": "Announced funding, R&D investment or grant allocation does not by itself establish profitability, cash runway, completed research or routine clinical adoption. Check the disclosed terms before drawing conclusions.",
+      "method": "source-digest",
+      "checked": "2026-12-07",
+      "created": "2026-12-07"
+    },
+    {
+      "id": "news-97921eb1ac8bdd9b",
+      "category": "partnerships",
+      "date": "2026-12-07",
+      "region": "Location not stated in headline",
+      "title": "Radiology Partners Announces Final Results of Offer to Purchase for Cash an Amount Equal to $66,598,066.00 Aggregate Principal Amount of its Second Lien Senior Secured PIK Notes due 2030",
+      "source": "Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPTFNUODlMX2pLSmQ3bkZleTFySDNPTkY1UFdDeHpfdFcyS2poSDhfY05MTlVOVlJNQW90bDZkcEM1V04zcEZQUzV0dFMta1NjWnV3eFAzdndfc0NEVmJjRG9UUUtFdE0tOXY5UllVdjBZSjh4UU5kVHlXdnI0TVZBN1dybVdFVE5CbnJLZlZBNEZhdlpzY1ZRczMySWtGazFQYUF0Y2hqb1p0anN0TndndDk4RS1qWjVTQ21mTjc0cjNXU2hfM1ZDcHc2VnJLZlVfb2o5bnYwelF5aFhtSklkWXo3NzFjcHE1ZFJXdGwwRWZkbkZPZk5obll5YzY3QWFWU2NQQ2xFTklrNFVqQkc4SThxMlVKb1JiY3NEQXZCVGxpMktCazJLeV9mYmRCTUhfMm1MNUZTZ1dMMmNzMHBYM3N2MkE4QWVGUWNsR09MekRNN1Rsb1p2YW5xVGJFRUJC?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Business Wire published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-07",
+      "created": "2026-12-07"
+    },
+    {
+      "id": "news-7debc842b648178b",
+      "category": "partnerships",
+      "date": "2026-12-07",
+      "region": "Location not stated in headline",
+      "title": "Weekly Recap: Radiology rollout and Michigan Medicine portal deal",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS09nTkhIUUl2TWxzNTBGdUZkV3BtVHdkamdjNFRodmN5dlJsYldPUlQwRWlBbEtBN1J4YUZlOXhRbXk3MElReWhNTXlZalIwV2NYNmctWGNyUEF6bEsxWHpFbjA0U05TWnV0S0p0S0txMXJ0Vmt1QWhvV1BqYk4zdU93NkJEM2tSWTMxdFVvalUxdHR4NU05dzRkTE5hYk42aDk3akU1MXJmczRhbEpEeFZTdG8yVko5Q245dlhjZnVCZGhl?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "TradingView published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-07",
+      "created": "2026-12-07"
+    },
+    {
+      "id": "news-cf6c843311b8a341",
+      "category": "partnerships",
+      "date": "2026-12-07",
+      "region": "Location not stated in headline",
+      "title": "CARPL.ai and RADPAIR partner to integrate agentic AI into radiology reporting",
+      "source": "DOTmed",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bjJnV3k1VEFaRmd0Smw5ZFNDT3pzUE15SERURUJWdndyUDlWekt2NTdDbzFPMThDcTZuaGFueV9WbGRtNFAyU0dXQUNKYUZV?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "DOTmed published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-07",
+      "created": "2026-12-07"
+    },
     {
       "id": "news-8afa70ab16c4710e",
       "category": "regulatory",
@@ -632,7 +696,7 @@
     }
   ],
   "backend": {
-    "last_attempt": "2026-11-30",
+    "last_attempt": "2026-12-07",
     "sources": [
       {
         "name": "Radiology Business",
@@ -644,35 +708,30 @@
       },
       {
         "name": "FDA News",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       },
       {
         "name": "Google News · regulatory",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       },
       {
         "name": "Google News · ma",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       },
       {
         "name": "Google News · funding",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       },
       {
         "name": "Google News · partnerships",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       }
     ],
     "new_articles": 4,
     "ai_articles": 0,
     "ai_errors": 0,
     "ai_enabled": false,
-    "successful_sources": 2
+    "successful_sources": 7
   },
   "seen": [
     {
@@ -864,6 +923,26 @@
       "title": "‘AI-enabled’ radiology practice raises $100M in growth capital",
       "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/ai-enabled-radiology-practice-raises-100m-growth-capital",
       "date": "2026-11-19"
+    },
+    {
+      "title": "New Lantern raises $55M to expand AI-native radiology workflow platform",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/new-lantern-raises-55m-expand-ai-native-radiology-workflow-platform",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Radiology Partners Announces Final Results of Offer to Purchase for Cash an Amount Equal to $66,598,066.00 Aggregate Principal Amount of its Second Lien Senior Secured PIK Notes due 2030",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPTFNUODlMX2pLSmQ3bkZleTFySDNPTkY1UFdDeHpfdFcyS2poSDhfY05MTlVOVlJNQW90bDZkcEM1V04zcEZQUzV0dFMta1NjWnV3eFAzdndfc0NEVmJjRG9UUUtFdE0tOXY5UllVdjBZSjh4UU5kVHlXdnI0TVZBN1dybVdFVE5CbnJLZlZBNEZhdlpzY1ZRczMySWtGazFQYUF0Y2hqb1p0anN0TndndDk4RS1qWjVTQ21mTjc0cjNXU2hfM1ZDcHc2VnJLZlVfb2o5bnYwelF5aFhtSklkWXo3NzFjcHE1ZFJXdGwwRWZkbkZPZk5obll5YzY3QWFWU2NQQ2xFTklrNFVqQkc4SThxMlVKb1JiY3NEQXZCVGxpMktCazJLeV9mYmRCTUhfMm1MNUZTZ1dMMmNzMHBYM3N2MkE4QWVGUWNsR09MekRNN1Rsb1p2YW5xVGJFRUJC?oc=5",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Weekly Recap: Radiology rollout and Michigan Medicine portal deal",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS09nTkhIUUl2TWxzNTBGdUZkV3BtVHdkamdjNFRodmN5dlJsYldPUlQwRWlBbEtBN1J4YUZlOXhRbXk3MElReWhNTXlZalIwV2NYNmctWGNyUEF6bEsxWHpFbjA0U05TWnV0S0p0S0txMXJ0Vmt1QWhvV1BqYk4zdU93NkJEM2tSWTMxdFVvalUxdHR4NU05dzRkTE5hYk42aDk3akU1MXJmczRhbEpEeFZTdG8yVko5Q245dlhjZnVCZGhl?oc=5",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "CARPL.ai and RADPAIR partner to integrate agentic AI into radiology reporting",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bjJnV3k1VEFaRmd0Smw5ZFNDT3pzUE15SERURUJWdndyUDlWekt2NTdDbzFPMThDcTZuaGFueV9WbGRtNFAyU0dXQUNKYUZV?oc=5",
+      "date": "2026-12-07"
     }
   ]
 }
