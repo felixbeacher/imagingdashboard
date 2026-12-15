@@ -1,7 +1,71 @@
 {
-  "edition": "2026-12-07",
+  "edition": "2026-12-15",
   "mode": "automated",
   "articles": [
+    {
+      "id": "news-179b1e5fdeba8ee7",
+      "category": "partnerships",
+      "date": "2026-12-14",
+      "region": "Location not stated in headline",
+      "title": "Rad Partners, Everlight Radiology CEOs discuss global expansion at RSNA 2026",
+      "source": "Radiology Business - rbj",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/rad-partners-everlight-radiology-ceos-discuss-global-expansion-rsna-2026",
+      "status": "Source report · unverified announcement",
+      "summary": "Radiology Business - rbj published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-15",
+      "created": "2026-12-15"
+    },
+    {
+      "id": "news-a2e6c5680b13f9d4",
+      "category": "ma",
+      "date": "2026-12-14",
+      "region": "Location not stated in headline",
+      "title": "Heico acquires medical imaging manufacturer with 70 employees",
+      "source": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZXBRTDllV1FQWjN2WGFSaWJaTEF1Q0RTektNQXNnTmxGVmxpbjdFdFEyajBPZ2RTdWdiRTh5d1hkeTgxSGJGZ2FOV2hiXzE2Ml85ekd1cXo4VzZtbF9ZNXgtd281dTFEcFRMalMwMDdocXdkRzFuampCel92bnRnOS1GWVRuYnhxT25ldG5lcmRpSGM3Y2xyaDFURUpzMDhQb3JiM3dCMA?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "The Business Journals published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Review whether a proposed ownership change could affect service support, supplier choice or contract renewal. Ask the companies about product roadmaps and continuity arrangements.",
+      "watch": "Check whether this is an agreement, a proposal or a completed transaction. Do not assume that an announced deal has closed.",
+      "method": "source-digest",
+      "checked": "2026-12-15",
+      "created": "2026-12-15"
+    },
+    {
+      "id": "news-8f3c78d4302d6f26",
+      "category": "ma",
+      "date": "2026-12-14",
+      "region": "Location not stated in headline",
+      "title": "HEICO Acquires High-Voltage Medical Imaging Components Manufacturer Parker Medical",
+      "source": "citybiz",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmpRLVlkMm10QzRpYVFaZzIxalIzNTNjYy1MNXNLb3RRNXhLdTJVYzdFZWhuMDByZGRBWm1BTkQ2LWNPVXRzV09wb3NDQlBoMDJRd3pyTE5fS2pOLXZwZFR4RkFtUllranctV1hQWksxcktOcGFKN3RBTDdBRU00aUttcHlZVE1FMDRQVG1DcHU1dE8yN1VqQlhqYjd2YjE0S3FCS3RId1pubzV1Z2NEUlFnWDl4amNUa0VfVkVR?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "citybiz published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Review whether a proposed ownership change could affect service support, supplier choice or contract renewal. Ask the companies about product roadmaps and continuity arrangements.",
+      "watch": "Check whether this is an agreement, a proposal or a completed transaction. Do not assume that an announced deal has closed.",
+      "method": "source-digest",
+      "checked": "2026-12-15",
+      "created": "2026-12-15"
+    },
+    {
+      "id": "news-855ce23d489ff9c0",
+      "category": "partnerships",
+      "date": "2026-12-14",
+      "region": "Location not stated in headline",
+      "title": "Fujifilm Europe, PIUR IMAGING announce distribution agreement for AI-powered thyroid ultrasound",
+      "source": "Applied Radiology",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0hyTzBtQUx3TThtU0hOSVY4NDN6aXZRQ1FWT3JZdFAwVDNkcHI2Uk9aNW1mLXlFRWhQWFRxQ2RkZ0ZpMXI2MUJBb0dNcVp2enJjeGF0NWRCYlpKMFJra1FwUGNaVm02NXBOZUlVLWpoWGdZR1F1Y3ByZmdhSk1ZUU5hLXRTeDZxVUg0WE11NHNqd1pKbHpZSklVMXNoeWNHZzBKb3VKYjJnUlBTaWp2WTJxQlJsOVhBR21yWk5qZTJTVC1UcG5PdTczQnc?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Applied Radiology published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-15",
+      "created": "2026-12-15"
+    },
     {
       "id": "news-f01f91583a55ec52",
       "category": "funding",
@@ -696,7 +760,7 @@
     }
   ],
   "backend": {
-    "last_attempt": "2026-12-07",
+    "last_attempt": "2026-12-15",
     "sources": [
       {
         "name": "Radiology Business",
@@ -708,7 +772,8 @@
       },
       {
         "name": "FDA News",
-        "status": "ok"
+        "status": "unavailable",
+        "reason": "HTTPError"
       },
       {
         "name": "Google News · regulatory",
@@ -731,7 +796,7 @@
     "ai_articles": 0,
     "ai_errors": 0,
     "ai_enabled": false,
-    "successful_sources": 7
+    "successful_sources": 6
   },
   "seen": [
     {
@@ -943,6 +1008,26 @@
       "title": "CARPL.ai and RADPAIR partner to integrate agentic AI into radiology reporting",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bjJnV3k1VEFaRmd0Smw5ZFNDT3pzUE15SERURUJWdndyUDlWekt2NTdDbzFPMThDcTZuaGFueV9WbGRtNFAyU0dXQUNKYUZV?oc=5",
       "date": "2026-12-07"
+    },
+    {
+      "title": "Rad Partners, Everlight Radiology CEOs discuss global expansion at RSNA 2026",
+      "url": "https://radiologybusiness.com/topics/healthcare-management/leadership/rad-partners-everlight-radiology-ceos-discuss-global-expansion-rsna-2026",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Heico acquires medical imaging manufacturer with 70 employees",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZXBRTDllV1FQWjN2WGFSaWJaTEF1Q0RTektNQXNnTmxGVmxpbjdFdFEyajBPZ2RTdWdiRTh5d1hkeTgxSGJGZ2FOV2hiXzE2Ml85ekd1cXo4VzZtbF9ZNXgtd281dTFEcFRMalMwMDdocXdkRzFuampCel92bnRnOS1GWVRuYnhxT25ldG5lcmRpSGM3Y2xyaDFURUpzMDhQb3JiM3dCMA?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "HEICO Acquires High-Voltage Medical Imaging Components Manufacturer Parker Medical",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmpRLVlkMm10QzRpYVFaZzIxalIzNTNjYy1MNXNLb3RRNXhLdTJVYzdFZWhuMDByZGRBWm1BTkQ2LWNPVXRzV09wb3NDQlBoMDJRd3pyTE5fS2pOLXZwZFR4RkFtUllranctV1hQWksxcktOcGFKN3RBTDdBRU00aUttcHlZVE1FMDRQVG1DcHU1dE8yN1VqQlhqYjd2YjE0S3FCS3RId1pubzV1Z2NEUlFnWDl4amNUa0VfVkVR?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Fujifilm Europe, PIUR IMAGING announce distribution agreement for AI-powered thyroid ultrasound",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0hyTzBtQUx3TThtU0hOSVY4NDN6aXZRQ1FWT3JZdFAwVDNkcHI2Uk9aNW1mLXlFRWhQWFRxQ2RkZ0ZpMXI2MUJBb0dNcVp2enJjeGF0NWRCYlpKMFJra1FwUGNaVm02NXBOZUlVLWpoWGdZR1F1Y3ByZmdhSk1ZUU5hLXRTeDZxVUg0WE11NHNqd1pKbHpZSklVMXNoeWNHZzBKb3VKYjJnUlBTaWp2WTJxQlJsOVhBR21yWk5qZTJTVC1UcG5PdTczQnc?oc=5",
+      "date": "2026-12-14"
     }
   ]
 }
