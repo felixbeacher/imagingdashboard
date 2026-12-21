@@ -1,7 +1,71 @@
 {
-  "edition": "2026-12-15",
+  "edition": "2026-12-21",
   "mode": "automated",
   "articles": [
+    {
+      "id": "news-df61c2fbf80d4bd4",
+      "category": "funding",
+      "date": "2026-12-21",
+      "region": "Location not stated in headline",
+      "title": "Quantivly Raises $7.5M Series A to Scale Its Radiology AI Platform",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUpNbmRDTzZEUTAxdThoNmJmN2plc3VOY2FHSDRORlVGVmJSTkxyd212Q2RuZDV2WFZOb3RsVVU1eWFBeW1rS0N3Z0xGUFl0R21sU05rLXVnVzlqNndhWDlHTzRmRUl0QllEWjNLbklQVDZkMHV6dGh6cG8yOGZfaHVBQ0Z6M2ZMeHNPTHNUQkE?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Unite.AI published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "For commercial financing, ask how capital supports product delivery and long-term maintenance; for research grants or R&D spending, check study scope, timelines and clinical translation.",
+      "watch": "Announced funding, R&D investment or grant allocation does not by itself establish profitability, cash runway, completed research or routine clinical adoption. Check the disclosed terms before drawing conclusions.",
+      "method": "source-digest",
+      "checked": "2026-12-21",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "news-a2090287c9688f21",
+      "category": "funding",
+      "date": "2026-12-21",
+      "region": "Location not stated in headline",
+      "title": "Quantivly Raises $7.5 Million Series A To Unlock Unused Medical Imaging Capacity",
+      "source": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEd3anlOYkUyN1JlUjFydkdMSTFZYjFZNnl2eHNhM3EyWlNzTjE2RXVUbUlldGJ4MUFYUU5LT012djUtYUdTeUxQV0dxMy1mN1VRRVl0R0Jqd0xzUE1qWkd4NUpON2dCMkhCX01nRDZqamlLV0F2TVJBaWc3NVEybDZuSFVZQ1Z6LUdRZEUyZ3JrdHNjWWZNNDhOVnpKZXNh?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Pulse 2.0 published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "For commercial financing, ask how capital supports product delivery and long-term maintenance; for research grants or R&D spending, check study scope, timelines and clinical translation.",
+      "watch": "Announced funding, R&D investment or grant allocation does not by itself establish profitability, cash runway, completed research or routine clinical adoption. Check the disclosed terms before drawing conclusions.",
+      "method": "source-digest",
+      "checked": "2026-12-21",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "news-ede778f79a49fa42",
+      "category": "partnerships",
+      "date": "2026-12-17",
+      "region": "Location not stated in headline",
+      "title": "Altrincham FC x Medical Imaging Partnership",
+      "source": "Altrincham FC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFhuNzJHejNoQmxFa0F3dGhrbDNwTHROeVFqUlk3dXgwQ0tTQWhWcHRXZ0tCd3dCSWFtNXNoa1VfZ1QwMnAtQlRDei1rNmM1Q19ka3NNdmhrN2NGV2hLLTYzRDM2WkZ2SjVycktzYTNBVjlmZFJXU3ZDWVd5WllGY1VpOTRHdw?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Altrincham FC published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-21",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "news-2656c4553ee8eb2b",
+      "category": "partnerships",
+      "date": "2026-12-17",
+      "region": "Location not stated in headline",
+      "title": "Philips, Tata Elxsi and Tata AutoComp join hands to explore strategic partnership for medical imaging",
+      "source": "Indian Pharma Post",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMG5UYm03cGVRck9uMUYxWDNLT2pPZlBpOGJKbHhrd1JnZ1I1aVB3ZGdReW9MOVcxdk9CWHN2MEdOMU9fZXZRcWVxaEtsYUdPN1o1YU1SNWdoRmVhUDNRYmZrUmQ5VE9Bck5hLU1oR3RBdlBzRmJDVEtGdGl5TS1yWklwRUVKUVQtUWpEMjZ1Y285MjRvUHNPamdzM1NQNHU2OEYyNEVmSlYxbmRtaVExSFlLU0ZxYjVWVmlXTkV6RGZPZHhxa29WZG5GZUxjSWZzNzBwWkJad2dXZVVK0gHwAUFVX3lxTE1WRFJ0VlBLYU5DWDFPbFFqYlZYdzBTZ2pOM0M3X2NKRk9HZGlDQjliN0YxekZyNEkwMmZvT1B6Wk95bjV5QWVkcVlpQ2FBVDBtT0RUa2dac3FqTkluRFlxVjZ3SUZnVC1jdkdhUThoWjZoeHdhbUxGM2wyX3RQMEstcDFrdW1hOWZFNXNrRnZmNHFNQU1qWVFhYi1YNjk1b0hRRW5HQW85U012YlFqRVA0NWF3ZFIyTC1lUzhDNjdpQ0lRZEE4a0FWdDNqbUxOb0xKVmh3WkhDOEhzNXZ4SHFVTTBMaTVwTEstVTJFNTE5ZQ?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Indian Pharma Post published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-21",
+      "created": "2026-12-21"
+    },
     {
       "id": "news-179b1e5fdeba8ee7",
       "category": "partnerships",
@@ -760,7 +824,7 @@
     }
   ],
   "backend": {
-    "last_attempt": "2026-12-15",
+    "last_attempt": "2026-12-21",
     "sources": [
       {
         "name": "Radiology Business",
@@ -772,8 +836,7 @@
       },
       {
         "name": "FDA News",
-        "status": "unavailable",
-        "reason": "HTTPError"
+        "status": "ok"
       },
       {
         "name": "Google News · regulatory",
@@ -796,7 +859,7 @@
     "ai_articles": 0,
     "ai_errors": 0,
     "ai_enabled": false,
-    "successful_sources": 6
+    "successful_sources": 7
   },
   "seen": [
     {
@@ -1028,6 +1091,26 @@
       "title": "Fujifilm Europe, PIUR IMAGING announce distribution agreement for AI-powered thyroid ultrasound",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0hyTzBtQUx3TThtU0hOSVY4NDN6aXZRQ1FWT3JZdFAwVDNkcHI2Uk9aNW1mLXlFRWhQWFRxQ2RkZ0ZpMXI2MUJBb0dNcVp2enJjeGF0NWRCYlpKMFJra1FwUGNaVm02NXBOZUlVLWpoWGdZR1F1Y3ByZmdhSk1ZUU5hLXRTeDZxVUg0WE11NHNqd1pKbHpZSklVMXNoeWNHZzBKb3VKYjJnUlBTaWp2WTJxQlJsOVhBR21yWk5qZTJTVC1UcG5PdTczQnc?oc=5",
       "date": "2026-12-14"
+    },
+    {
+      "title": "Quantivly Raises $7.5M Series A to Scale Its Radiology AI Platform",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUpNbmRDTzZEUTAxdThoNmJmN2plc3VOY2FHSDRORlVGVmJSTkxyd212Q2RuZDV2WFZOb3RsVVU1eWFBeW1rS0N3Z0xGUFl0R21sU05rLXVnVzlqNndhWDlHTzRmRUl0QllEWjNLbklQVDZkMHV6dGh6cG8yOGZfaHVBQ0Z6M2ZMeHNPTHNUQkE?oc=5",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Quantivly Raises $7.5 Million Series A To Unlock Unused Medical Imaging Capacity",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEd3anlOYkUyN1JlUjFydkdMSTFZYjFZNnl2eHNhM3EyWlNzTjE2RXVUbUlldGJ4MUFYUU5LT012djUtYUdTeUxQV0dxMy1mN1VRRVl0R0Jqd0xzUE1qWkd4NUpON2dCMkhCX01nRDZqamlLV0F2TVJBaWc3NVEybDZuSFVZQ1Z6LUdRZEUyZ3JrdHNjWWZNNDhOVnpKZXNh?oc=5",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Altrincham FC x Medical Imaging Partnership",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFhuNzJHejNoQmxFa0F3dGhrbDNwTHROeVFqUlk3dXgwQ0tTQWhWcHRXZ0tCd3dCSWFtNXNoa1VfZ1QwMnAtQlRDei1rNmM1Q19ka3NNdmhrN2NGV2hLLTYzRDM2WkZ2SjVycktzYTNBVjlmZFJXU3ZDWVd5WllGY1VpOTRHdw?oc=5",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Philips, Tata Elxsi and Tata AutoComp join hands to explore strategic partnership for medical imaging",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMG5UYm03cGVRck9uMUYxWDNLT2pPZlBpOGJKbHhrd1JnZ1I1aVB3ZGdReW9MOVcxdk9CWHN2MEdOMU9fZXZRcWVxaEtsYUdPN1o1YU1SNWdoRmVhUDNRYmZrUmQ5VE9Bck5hLU1oR3RBdlBzRmJDVEtGdGl5TS1yWklwRUVKUVQtUWpEMjZ1Y285MjRvUHNPamdzM1NQNHU2OEYyNEVmSlYxbmRtaVExSFlLU0ZxYjVWVmlXTkV6RGZPZHhxa29WZG5GZUxjSWZzNzBwWkJad2dXZVVK0gHwAUFVX3lxTE1WRFJ0VlBLYU5DWDFPbFFqYlZYdzBTZ2pOM0M3X2NKRk9HZGlDQjliN0YxekZyNEkwMmZvT1B6Wk95bjV5QWVkcVlpQ2FBVDBtT0RUa2dac3FqTkluRFlxVjZ3SUZnVC1jdkdhUThoWjZoeHdhbUxGM2wyX3RQMEstcDFrdW1hOWZFNXNrRnZmNHFNQU1qWVFhYi1YNjk1b0hRRW5HQW85U012YlFqRVA0NWF3ZFIyTC1lUzhDNjdpQ0lRZEE4a0FWdDNqbUxOb0xKVmh3WkhDOEhzNXZ4SHFVTTBMaTVwTEstVTJFNTE5ZQ?oc=5",
+      "date": "2026-12-17"
     }
   ]
 }
