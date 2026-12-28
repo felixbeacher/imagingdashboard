@@ -1,7 +1,71 @@
 {
-  "edition": "2026-12-21",
+  "edition": "2026-12-28",
   "mode": "automated",
   "articles": [
+    {
+      "id": "news-957e6a5682fe135d",
+      "category": "regulatory",
+      "date": "2026-12-24",
+      "region": "United States (named in headline)",
+      "title": "mlHealth 360 Gets Second US FDA Clearance for AI Radiology",
+      "source": "eHealth Magazine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ha0JvQVNaOTNPcFJ5d0ZYb1ZSa0JWLVdwc3NMYVhGYzN1dE0ycmwyMVBuc2FWUzZ2cERTVW85OGpYVUJCVWFycV9QejRRTHlYWWdTTHV4bzFxc28yUGQ3ZTdFZURhVDlsTU5ZeXExdmlzb0ZoNUtaOGpzTF9rWEk?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "eHealth Magazine published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Check the authorised indication, jurisdiction and compatibility with your clinical workflow before considering adoption. Ask for the decision record and local validation evidence.",
+      "watch": "Regulatory authorisation does not by itself demonstrate improved patient outcomes, reimbursement or suitability for every scanner.",
+      "method": "source-digest",
+      "checked": "2026-12-28",
+      "created": "2026-12-28"
+    },
+    {
+      "id": "news-df13dba56b5e3364",
+      "category": "funding",
+      "date": "2026-12-24",
+      "region": "Location not stated in headline",
+      "title": "Quantivly Raises $7.5M in Series A Funding to Expand AI-Powered Radiology Operations Platform",
+      "source": "Digital Health News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNXdyVXdVOGFVWDVwbWw4elBsNjJBeWVvbkF2MnNjempwM1M2SzZvQUFKSEp5eEF5ZkQ3eHdlOVgwVkhwVnhFRkV1SjBlT1c0WFJrVHc5bUFmdko4ZmNIYUFTa0FOLW5vSHVxeEpRR0RmbktxUUdVVzJCYS1vT0dNa1JBY0RkSjFVLXc?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Digital Health News published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "For commercial financing, ask how capital supports product delivery and long-term maintenance; for research grants or R&D spending, check study scope, timelines and clinical translation.",
+      "watch": "Announced funding, R&D investment or grant allocation does not by itself establish profitability, cash runway, completed research or routine clinical adoption. Check the disclosed terms before drawing conclusions.",
+      "method": "source-digest",
+      "checked": "2026-12-28",
+      "created": "2026-12-28"
+    },
+    {
+      "id": "news-25abeb0bfdd016a8",
+      "category": "regulatory",
+      "date": "2026-12-23",
+      "region": "United States (named in headline)",
+      "title": "mlHealth 360 secures second US FDA clearance for AI-powered radiology solution",
+      "source": "BioSpectrum India",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUdsODNLVWg2eHRWZUNfXzFLdTVqeFMtYW9HM2JBUTV2MlRNWjBHcGN3UUJnWlFkblAtRWZvbHdORnJxSXZDV2UxUi1ITDhOdUZKaTBpc3ZvNGtNS1JfN3hDcUl2OGRDeDZDajRuM0Y2bmNNN3dYVDB6bUhoS3hsaktiVnE5QS1waEg2aERPRE9DU3d5QkxkNGYyVTVTQWx5Q2lsUzVweGszOUd3c0VOd0xPQTRaYm5WTXNkZDZFVjgybHhpOGFCcHRn?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "BioSpectrum India published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Check the authorised indication, jurisdiction and compatibility with your clinical workflow before considering adoption. Ask for the decision record and local validation evidence.",
+      "watch": "Regulatory authorisation does not by itself demonstrate improved patient outcomes, reimbursement or suitability for every scanner.",
+      "method": "source-digest",
+      "checked": "2026-12-28",
+      "created": "2026-12-28"
+    },
+    {
+      "id": "news-afc550b583c06d3d",
+      "category": "partnerships",
+      "date": "2026-12-23",
+      "region": "Location not stated in headline",
+      "title": "THE MEDICAL IMAGING PARTNERSHIP DBA PRECISION IMAGING CENTER NOTICE OF DATA PRIVACY EVENT",
+      "source": "Laurel Leader-Call",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPXzZ5M3RZU0RjX1BCODlOYnliWlJYMy1EMEI5MHhmXzNxVmthNk1UdjJoel9hSlIxb0FjbGNCWE80M0YwaTQybGh4WTlGZE1tdzI1VHJ4a2N0ZVI3VnYwNWpVY1lPUGdYR3NKOUFxM3dRZE1XeWtyX2dUNXIyemYweXNCUmZiYkZpY1RMenItd3Z1cDJFSTRsUTFIWXJMS2hVSDRLRE9jMHJmeHp3aVVyN3BISkRQVDJ5Z0hnc2xIOWNhVzdvT18tZVhmTy1KMFh2eDVvNVZlU3loRWI1M1c5VDFZb016VTlzRW1RMmo0czhLTDZ3Tms2RC1BeUJlTUxNLUpZdE1lel94LVdqYmZrWGtDYnY0VktuRUFnYjVtdkxIQlF2?oc=5",
+      "status": "Source report · unverified announcement",
+      "summary": "Laurel Leader-Call published the report linked below (headline reproduced above; full report not independently verified).",
+      "meaning": "Ask what is actually available: product access, integration, local support or a named deployment. Evaluate implementation responsibilities and compatibility with your existing systems.",
+      "watch": "A partnership announcement is not evidence of a completed rollout, revenue or improved clinical outcomes. Look for named customers and measured results.",
+      "method": "source-digest",
+      "checked": "2026-12-28",
+      "created": "2026-12-28"
+    },
     {
       "id": "news-df61c2fbf80d4bd4",
       "category": "funding",
@@ -824,7 +888,7 @@
     }
   ],
   "backend": {
-    "last_attempt": "2026-12-21",
+    "last_attempt": "2026-12-28",
     "sources": [
       {
         "name": "Radiology Business",
@@ -1111,6 +1175,26 @@
       "title": "Philips, Tata Elxsi and Tata AutoComp join hands to explore strategic partnership for medical imaging",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMG5UYm03cGVRck9uMUYxWDNLT2pPZlBpOGJKbHhrd1JnZ1I1aVB3ZGdReW9MOVcxdk9CWHN2MEdOMU9fZXZRcWVxaEtsYUdPN1o1YU1SNWdoRmVhUDNRYmZrUmQ5VE9Bck5hLU1oR3RBdlBzRmJDVEtGdGl5TS1yWklwRUVKUVQtUWpEMjZ1Y285MjRvUHNPamdzM1NQNHU2OEYyNEVmSlYxbmRtaVExSFlLU0ZxYjVWVmlXTkV6RGZPZHhxa29WZG5GZUxjSWZzNzBwWkJad2dXZVVK0gHwAUFVX3lxTE1WRFJ0VlBLYU5DWDFPbFFqYlZYdzBTZ2pOM0M3X2NKRk9HZGlDQjliN0YxekZyNEkwMmZvT1B6Wk95bjV5QWVkcVlpQ2FBVDBtT0RUa2dac3FqTkluRFlxVjZ3SUZnVC1jdkdhUThoWjZoeHdhbUxGM2wyX3RQMEstcDFrdW1hOWZFNXNrRnZmNHFNQU1qWVFhYi1YNjk1b0hRRW5HQW85U012YlFqRVA0NWF3ZFIyTC1lUzhDNjdpQ0lRZEE4a0FWdDNqbUxOb0xKVmh3WkhDOEhzNXZ4SHFVTTBMaTVwTEstVTJFNTE5ZQ?oc=5",
       "date": "2026-12-17"
+    },
+    {
+      "title": "mlHealth 360 Gets Second US FDA Clearance for AI Radiology",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ha0JvQVNaOTNPcFJ5d0ZYb1ZSa0JWLVdwc3NMYVhGYzN1dE0ycmwyMVBuc2FWUzZ2cERTVW85OGpYVUJCVWFycV9QejRRTHlYWWdTTHV4bzFxc28yUGQ3ZTdFZURhVDlsTU5ZeXExdmlzb0ZoNUtaOGpzTF9rWEk?oc=5",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Quantivly Raises $7.5M in Series A Funding to Expand AI-Powered Radiology Operations Platform",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNXdyVXdVOGFVWDVwbWw4elBsNjJBeWVvbkF2MnNjempwM1M2SzZvQUFKSEp5eEF5ZkQ3eHdlOVgwVkhwVnhFRkV1SjBlT1c0WFJrVHc5bUFmdko4ZmNIYUFTa0FOLW5vSHVxeEpRR0RmbktxUUdVVzJCYS1vT0dNa1JBY0RkSjFVLXc?oc=5",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "mlHealth 360 secures second US FDA clearance for AI-powered radiology solution",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUdsODNLVWg2eHRWZUNfXzFLdTVqeFMtYW9HM2JBUTV2MlRNWjBHcGN3UUJnWlFkblAtRWZvbHdORnJxSXZDV2UxUi1ITDhOdUZKaTBpc3ZvNGtNS1JfN3hDcUl2OGRDeDZDajRuM0Y2bmNNN3dYVDB6bUhoS3hsaktiVnE5QS1waEg2aERPRE9DU3d5QkxkNGYyVTVTQWx5Q2lsUzVweGszOUd3c0VOd0xPQTRaYm5WTXNkZDZFVjgybHhpOGFCcHRn?oc=5",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "THE MEDICAL IMAGING PARTNERSHIP DBA PRECISION IMAGING CENTER NOTICE OF DATA PRIVACY EVENT",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPXzZ5M3RZU0RjX1BCODlOYnliWlJYMy1EMEI5MHhmXzNxVmthNk1UdjJoel9hSlIxb0FjbGNCWE80M0YwaTQybGh4WTlGZE1tdzI1VHJ4a2N0ZVI3VnYwNWpVY1lPUGdYR3NKOUFxM3dRZE1XeWtyX2dUNXIyemYweXNCUmZiYkZpY1RMenItd3Z1cDJFSTRsUTFIWXJMS2hVSDRLRE9jMHJmeHp3aVVyN3BISkRQVDJ5Z0hnc2xIOWNhVzdvT18tZVhmTy1KMFh2eDVvNVZlU3loRWI1M1c5VDFZb016VTlzRW1RMmo0czhLTDZ3Tms2RC1BeUJlTUxNLUpZdE1lel94LVdqYmZrWGtDYnY0VktuRUFnYjVtdkxIQlF2?oc=5",
+      "date": "2026-12-23"
     }
   ]
 }
